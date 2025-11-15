@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Premium Glasses</title>
+    <link rel="stylesheet" href="assets/css/contact.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        .info-card {
+    background-color: #e6f0ff;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+.info-card h2 {
+    color: #003366;
+    margin-bottom: 15px;
+}
+.business-hours .day,
+.company-info p {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px dashed #aac6f5;
+    padding: 8px 0;
+    font-size: 15px;
+    color: #003366;
+}
+
+/* Map Styling */
+iframe {
+    width: 100%;
+    border-radius: 8px;
+    margin-top: 30px;
+}
+
+/* Visitor Counter */
+.visitor-counter {
+    color: #ffffff;
+    font-weight: 500;
+}
+.visitor-counter i {
+    margin-right: 5px;
+}
+    </style>
+</head>
+<body>
+        <header>
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top mb-5 position-relative ">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <i class="fas fa-glasses me-2"></i>Persol
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#brands">Brands</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#categories">Categories</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="products.html">Products</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="visitor-counter ms-3">
+                    <i class="fas fa-users me-2"></i><span id="visitorCount">0</span>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div class="container mt-5" >
+        <header class="mt-5" style="margin: 60px 0px;">
+            <h2 class="section-title">Contact Us</h2>
+            <p class="text-center mb-5">Discover our handpicked selection of premium eyewear.</p>
+        </header>
+
+        <div class="content-wrapper">
+            <div class="contact-form-section">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+                        <div id="nameError" class="error-message"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+                <div id="successMessage" class="success-message">
+                    <i class="fas fa-check-circle"></i>
+                    <p>Thank You, Your message has been successfully sent!</p>
+                </div>
+            </div>
+            
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3618.4466407511723!2d66.95803747097436!3d24.91685009416263!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb31525513f5093%3A0x93d04a3792c32017!2s24%20Market%20Rd%2C%20Sector%205%20Karachi%2C%20Pakistan!5e0!3m2!1sen!2s!4v1759575572101!5m2!1sen!2s" width="550" height="530" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                
+                <div class="info-card">
+                    <h2><i class="fas fa-clock"></i> Business Hours</h2>
+                    <div class="business-hours">
+                        <div class="day">
+                            <span>Monday - Friday</span>
+                            <span>9:00 AM - 10:00 PM</span>
+                        </div>
+                        <div class="day">
+                            <span>Saturday</span>
+                            <span>10:00 AM - 8:00 PM</span>
+                        </div>
+                        <div class="day">
+                            <span>Sunday</span>
+                            <span>Closed</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="info-card">
+                    <h2><i class="fas fa-info-circle"></i> Company Info</h2>
+                    <div class="company-info">
+                        <p><i class="fas fa-phone"></i>Helpline: &nbsp; +92 300 1234567</p>
+                        <p><i class="fas fa-envelope"></i>Email: &nbsp;&nbsp; &nbsp; info@premiumglasses.com</p>
+                        <p><i class="fas fa-globe"></i>Website: &nbsp; www.premiumglasses.com</p>
+                        <p><i class="fas fa-map-pin"></i>City: &nbsp; &nbsp; &nbsp; &nbsp; Karachi, Pakistan</p>
+                        <p><i class="fas fa-calendar-alt"></i> Since: &nbsp; &nbsp; &nbsp; 2022</p>
+                        <p><i class="fas fa-glasses"></i>Company: &nbsp; Persol Glasses</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="assets/js/script.js"></script>
+       <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Simple visitor counter using localStorage
+        document.addEventListener('DOMContentLoaded', function() {
+            // Visitor counter
+            let count = localStorage.getItem('visitorCount') || 0;
+            count++;
+            localStorage.setItem('visitorCount', count);
+            document.getElementById('visitorCount').textContent = count;
+            
+            // Smooth scrolling for navigation links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    if(targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if(targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+            
+            // Navbar background on scroll
+            window.addEventListener('scroll', function() {
+                const navbar = document.querySelector('.navbar');
+                if(window.scrollY > 50) {
+                    navbar.classList.add('bg-dark');
+                } else {
+                    navbar.classList.remove('bg-dark');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Persol - Premium Lenses & Frames</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        .hero-section{
+            background-image: url('assets/images/sherri.png');
+            background-position: 0px -100px;
+            background-position: cover;
+        }
+        h1{
+            text-align:end ;
+        }
+
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+     <header>
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <i class="fas fa-glasses me-2"></i>Persol
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="brands.html">Brands</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link active" href="products.html">Products</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="visitor-counter ms-3">
+                    <i class="fas fa-users me-2"></i><span id="visitorCount">0</span>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <section id="products" class="py-5 bg-light mt-5">
+        <div class="container">
+            <h2 class="section-title">All Products</h2>
+            <p class="text-center mb-5">Discover our handpicked selection of premium eyewear.</p>
+            <div class="m-auto text-center mb-4">
+
+                <a href="sunglasses.html" class="btn btn-sm btn-primary">Sunglasses</a>
+                <a href="eyeglasses.html" class="btn btn-sm btn-primary">eyeglasses</a>
+                <a href="lens.html" class="btn btn-sm btn-primary">lens</a>
+            </div>
+            <h1>Sun Glasses</h1>
+            <div class="row" id="product">
+            </div>
+            <h1>Eye Glasses</h1>
+            <div class="row" id="eyeglasses">
+            </div>
+            <h1>Lens </h1>
+            <div class="row" id="lens">
+            </div>
+        </div>
+    </section>
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>

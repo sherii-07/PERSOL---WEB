@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Persol - Premium Lenses & Frames</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        .hero-section{
+            background-image: url('assets/images/sherri.png');
+            background-position: 0px -100px;
+            background-position: cover;
+        }
+
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <i class="fas fa-glasses me-2"></i>Persol
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="brands.html">Brands</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="products.html">Products</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="visitor-counter ms-3">
+                    <i class="fas fa-users me-2"></i><span id="visitorCount">0</span>
+                </div>
+            </div>
+        </nav>
+    </header>
+ <!-- Products Section -->
+     <section id="brands" class="py-5 bg-light mt-5">
+        <div class="container">
+            <h2 class="section-title">Our Brands</h2>
+            <p class="text-center mb-5">We partner with the world's leading eyewear brands to bring you exceptional quality and style.</p>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card text-center p-4">
+                        <img src="assets/images/rayban1.webp" alt="Ray-Ban" class="brand-logo mx-auto">
+                        <h4>Ray-Ban</h4>
+                        <p>Iconic sunglasses and eyeglasses known for timeless style and superior quality.</p>
+                        <a href="sunglasses.html" class="btn btn-outline-primary">View Collection</a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card text-center p-4">
+                        <img src="assets/images/blackgray.webp" alt="Persol" class="brand-logo mx-auto">
+                        <h4>Persol</h4>
+                        <p>Luxury Italian frames celebrated for their craftsmanship and distinctive design.</p>
+                        <a href="eyeglasses.html" class="btn btn-outline-primary">View Collection</a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card text-center p-4">
+                        <img src="assets/images/BROWN.jpg" alt="Oakley" class="brand-logo mx-auto">
+                        <h4>Oakley</h4>
+                        <p>High-performance sports eyewear with advanced lens technology.</p>
+                        <a href="lens.html" class="btn btn-outline-primary">View Collection</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Simple visitor counter using localStorage
+        document.addEventListener('DOMContentLoaded', function() {
+            // Visitor counter
+            let count = localStorage.getItem('visitorCount') || 0;
+            count++;
+            localStorage.setItem('visitorCount', count);
+            document.getElementById('visitorCount').textContent = count;
+            
+            // Smooth scrolling for navigation links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    if(targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if(targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+            
+            // Navbar background on scroll
+            window.addEventListener('scroll', function() {
+                const navbar = document.querySelector('.navbar');
+                if(window.scrollY > 50) {
+                    navbar.classList.add('bg-dark');
+                } else {
+                    navbar.classList.remove('bg-dark');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

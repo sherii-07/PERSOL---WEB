@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Persol - Premium Lenses & Frames</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<style>
+    /* Team member card tweaks */
+    #team .card {
+        border-radius: 12px;
+        transition: transform 0.3s ease;
+    }
+
+    .card img {
+        object-fit: contain;
+    }
+
+    #team .card:hover {
+        transform: translateY(-8px);
+    }
+
+    /* Social media icons styling */
+    #social-media .social-icons a {
+        font-size: 2rem;
+        color: var(--primary-color);
+        transition: color 0.3s ease;
+    }
+
+    #social-media .social-icons a:hover {
+        color: var(--highlight-color);
+    }
+
+    /* Center and spacing for lead paragraphs */
+    #mission p,
+    #vision p {
+        font-size: 1.1rem;
+        color: var(--secondary-color);
+    }
+
+    /* Section spacing */
+    #mission,
+    #vision,
+    #team,
+    #social-media {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+</style>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <i class="fas fa-glasses me-2"></i>Persol
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link " href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="brands.html">Brands</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="products.html">Products</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="visitor-counter ms-3">
+                    <i class="fas fa-users me-2"></i><span id="visitorCount">0</span>
+                </div>
+            </div>
+        </nav>
+    </header>
+<section id="about" class="py-5 mt-5">
+    <div class="container">
+        <h2 class="section-title">About Persol</h2>
+        <div class="row align-items-center">
+            <div class="col-lg-6 mb-4 mb-lg-0">
+                <img src="assets/images/persol.jpg"
+                    alt="About Persol" class="img-fluid rounded shadow" />
+            </div>
+            <div class="col-lg-6">
+                <h3 class="mb-4">Crafting Vision Since 1917</h3>
+                <p class="mb-4">
+                    Persol has been at the forefront of eyewear innovation for over a century, combining Italian
+                    craftsmanship with cutting-edge technology to create frames and lenses that enhance both vision
+                    and style.
+                </p>
+                <p class="mb-4">
+                    Our commitment to quality and attention to detail has made us a trusted name in optical
+                    excellence worldwide.
+                </p>
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <h5><i class="fas fa-award text-primary me-2"></i>Premium Quality</h5>
+                        <p>All our products undergo rigorous quality checks to ensure durability and performance.
+                        </p>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <h5><i class="fas fa-eye text-primary me-2"></i>Vision Care</h5>
+                        <p>We prioritize eye health with lenses that provide optimal protection and clarity.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Our Mission Section -->
+        <section id="mission" class="mt-5">
+            <h2 class="section-title">Our Mission</h2>
+            <p class="lead text-center mx-auto" style="max-width: 800px;">
+                Our mission is to enhance your vision and style with premium, comfortable, and innovative
+                eyeglasses. We strive to combine quality craftsmanship with modern design, helping you see the world
+                clearly while expressing your unique personality. Your perfect pair awaits with Persol — where
+                clarity meets elegance.
+            </p>
+        </section>
+
+        <!-- Our Vision Section -->
+        <section id="vision" class="mt-5">
+            <h2 class="section-title">Our Vision</h2>
+            <p class="lead text-center mx-auto" style="max-width: 800px;">
+                To become a leading name in eyewear by continuously innovating and setting new standards for
+                quality, comfort, and style. We envision a world where everyone experiences perfect vision with
+                confidence and elegance, making Persol the trusted choice for eyeglasses worldwide.
+            </p>
+        </section>
+
+        <!-- Our Team Members Section -->
+        <section id="team" class="mt-5">
+            <h2 class="section-title">Our Team Members</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="assets/images/38eb0b22-acdc-48b5-889f-ccb57bb32643.jpg" class="card-img-top" alt="Shaheryar" />
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Shaheryar</h5>
+                            <p class="card-subtitle mb-2 text-muted">Chief Executive Officer</p>
+                            <i class="fab fa-facebook-f"></i>
+                            <i class="fab fa-twitter"></i>
+                            <i class="fab fa-instagram"></i>
+                            <i class="fab fa-linkedin"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="assets/images/sameer.jpeg" class="card-img-top" alt="Sameer" />
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Sameer</h5>
+                            <p class="card-subtitle mb-2 text-muted">CEO Assistant</p>
+                            <i class="fab fa-facebook-f"></i>
+                            <i class="fab fa-twitter"></i>
+                            <i class="fab fa-instagram"></i>
+                            <i class="fab fa-linkedin"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="assets/images/maaz.jpeg" class="card-img-top" alt="Maaz" />
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Maaz</h5>
+                            <p class="card-subtitle mb-2 text-muted">Head of Product Design</p>
+                            <i class="fab fa-facebook-f"></i>
+                            <i class="fab fa-twitter"></i>
+                            <i class="fab fa-instagram"></i>
+                            <i class="fab fa-linkedin"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="assets/images/shaheryar.jpg" class="card-img-top" alt="Ayan" />
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Ayan</h5>
+                            <p class="card-subtitle mb-2 text-muted">Lead Optometrist</p>
+                            <i class="fab fa-facebook-f"></i>
+                            <i class="fab fa-twitter"></i>
+                            <i class="fab fa-instagram"></i>
+                            <i class="fab fa-linkedin"></i>
+                        </div>
+                    </div>
+                </div>
+            
+             <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="assets/images/shafaq.jpeg" class="card-img-top" alt="Shafaq" />
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Shafaq</h5>
+                            <p class="card-subtitle mb-2 text-muted">Project Manager</p>
+                            <i class="fab fa-facebook-f"></i>
+                            <i class="fab fa-twitter"></i>
+                            <i class="fab fa-instagram"></i>
+                            <i class="fab fa-linkedin"></i>
+                        </div>
+                    </div>
+                </div>
+            
+             <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="assets/images/muskan.jpeg" class="card-img-top" alt="Muskan" />
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Muskan</h5>
+                            <p class="card-subtitle mb-2 text-muted">Assistant Manager</p>
+                            <i class="fab fa-facebook-f"></i>
+                            <i class="fab fa-twitter"></i>
+                            <i class="fab fa-instagram"></i>
+                            <i class="fab fa-linkedin"></i>
+                        </div>
+                    </div>
+                </div>
+            
+        </section>
+
+        <!-- Social Media Section -->
+        <section id="social-media" class="mt-5 text-center">
+            <h2 class="section-title">Connect with Us</h2>
+            <div class="social-icons d-flex justify-content-center gap-4">
+                <a href="https://facebook.com/persol" target="_blank" aria-label="Facebook"><i
+                        class="fab fa-facebook-f"></i></a>
+                <a href="https://twitter.com/persol" target="_blank" aria-label="Twitter"><i
+                        class="fab fa-twitter"></i></a>
+                <a href="https://instagram.com/persol" target="_blank" aria-label="Instagram"><i
+                        class="fab fa-instagram"></i></a>
+                <a href="https://linkedin.com/company/persol" target="_blank" aria-label="LinkedIn"><i
+                        class="fab fa-linkedin-in"></i></a>
+            </div>
+        </section>
+    </div>
+</section>
+<script src="assets/js/script.js"></script>
+</body>
+
+</html>

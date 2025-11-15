@@ -1,0 +1,122 @@
+[
+ {
+    "id" : 1,
+    "color": "Gray Blue",
+    "price" : 3700.00,
+    "modality": "Monthly",
+    "base curve": 8.6,
+    "diameter": 14.5, 
+    "water content": 38,
+    "image": "assets/images/lens.jpg",
+    "material": "Polymacon",
+    "description": "Bella Contact Lenses were launched back in 2008 in the Middle East, Lebanon. Their Natural collection is one of the earlier collections that is still quite popular due to the natural look of the lens. The collection includes eye lenses in ten glorious colors. The Bella Gray Blue Eye Lenses are most suitable for those who are looking for grayish blue for their "
+ },
+ {
+    "id" : 2,
+    "color": " Bluish Gray",
+    "price" : 1750.00,
+    "modality": "Monthly",
+    "base curve": 8.6,
+    "diameter": 14.2, 
+    "water content": 55,
+    "image": "assets/images/LENS2.PNG",
+    "material": " Methafilcon A",
+    "description": "Color: Bluish Gray For Eyesight and cosmetic looks With Biocompatible elements that makes  the lenses soft & comfortable throughout the day with High Water retention which allows high oxygen permeability Ideal for eye dryness HD design With UV blocker Made with USA materials FDA and CE approved"
+ },
+ {
+    "id" : 3,
+    "color": "A mixture of natural blue color when worn gives off its blue radiance.",
+    "price" : 3500.00,
+    "modality": "6 Monthly",
+    "base curve": 8.6,
+    "diameter": 14.2, 
+    "water content": 38,
+    "image": "assets/images/LENSME.webp",
+    "material": "Polymacon",
+    "description": "Discover the enchanting charm of Lensme Sky contact lenses. These lenses boast a captivating sky-blue color, transforming your natural brown eyes into a mesmerizing shade of blue. Perfect for enhancing your makeup, especially with smokey eyes, they bring a fresh and vibrant look to your appearance. Made by Lensme, a brand known for its high-quality products, these lenses are designed for comfort and style. They have a water content of 38%, ensuring your eyes stay hydrated. With a base curve of 8.6 mm and a diameter of 14.2 mm, they fit comfortably and are easy to adapt to. These lenses are durable, resistant to flexure and fracture, and have excellent surface wet ability. Plus, you can enjoy this stunning look for up to 6 months, thanks to their 6-month replacement cycle. "
+ },
+ {
+    "id" : 4,
+    "color": "Brilliant Blue",
+    "price" : 5000.00,
+    "modality": "Monthly",
+    "base curve": 8.6,
+    "diameter": 14.5, 
+    "water content": 55,
+    "image": "assets/images/blue.jpg",
+    "material": "45% polymer (phemfilcon)",
+    "description": "FreshLook eye contact lenses have progressed to be one of the most leading brands of contact lenses across the globe. They offer a huge array of gorgeous contact lens tones whose need has ever been rising. The FreshLook eye lenses are manufactured by one of the most famous eye care professionals, Alcon Ciba Vision. These eye lenses have been designed to suit both light and dark-hued eyes. They can boost your natural eye shade and provide you a more subtle appearance. FreshLook colored eye lenses are the best choices if you require to totally change your look; whether you want to take on a bold, classic, innocent, or dramatic look.  "
+ },
+ {
+    "id" : 5,
+    "color": "Cool Blue",
+    "price" : 53700.00,
+    "modality": "Monthly",
+    "base curve": 8.6,
+    "diameter": 14.5, 
+    "water content": 38,
+    "image": "assets/images/cool.jpg",
+    "material": "Polymacon",
+    "description": "Bella Contact Lenses were launched back in 2008 in the Middle East, Lebanon. Their Natural collection is one of the earlier collections that is still quite popular due to the natural look of the lens. The collection includes eye lenses in ten glorious colors. The Bella Cool Blue Eye Lenses are most suitable for those who are looking for light blue for their eye color. These stunning shades are not only extremely comfortable to wear but also provide beauty and depth to your eyes."
+ },
+ {
+    "id" : 6,
+    "color": "Pine",
+    "price" : 4999.00,
+    "modality": "Monthly",
+    "base curve": 8.6,
+    "diameter": 14.2, 
+    "water content": 55,
+    "image": "assets/images/pine.webp",
+    "material": "Methafilcon A",
+    "description": "Bella Contact Lenses were launched back in 2008 in the Middle East, Lebanon. Their Natural collection is one of the earlier collections that is still quite popular due to the natural look of the lens. The collection includes eye lenses in ten glorious colors. The Bella Cool Blue Eye Lenses are most suitable for those who are looking for light blue for their eye color. These stunning shades are not only extremely comfortable to wear but also provide beauty and depth to your eyes."
+ },
+ {
+    "id" : 7,
+    "color": "Cinnamon Brown",
+    "price" : 4999.00,
+    "modality": "Monthly",
+    "base curve": 8.6,
+    "diameter": 14.5, 
+    "water content": 38,
+    "image": "assets/images/brown.jpg",
+    "material": "Polymacon",
+    "description": "Bella Contact Lenses have an artistic design and top-notch quality, making them very popular amongst fashion enthusiasts and trendsetters from countries such as UAE, USA, Turkey, Canada, Saudi Arabia, UK, and many other GCC countries. Another reason for their quick popularity and immense social media craze is that well-known celebrities, including Nadine Nassib Njeim and Kim Kardashian, have designed these lenses. Thanks to their sixty gorgeous lens colors within eight exclusive collections, you will become a Bella addict and won’t switch to any other brand."
+ },
+ {
+    "id" : 8,
+    "color": "Brown Shadow",
+    "price" : 5200.00,
+    "modality": "Monthly",
+    "base curve": 8.60,
+    "diameter": 14.5, 
+    "water content": 38,
+    "image": "assets/images/shadow.webp",
+    "material": "Polymacon",
+    "description": "Bella Contact Lenses were launched back in 2008 in the Middle East, Lebanon. Diamond’s charm and brightness inspire the new Diamond collection by Bella. Their Diamond collection includes contact lenses in eight attractive tones. The Bella Brown Shadow Contact Lens is most suitable for those who are looking for brown for their eye color. The famous model Kim Kardashian launched brown color contact lenses by Bella."
+ },
+  {
+    "id" : 9,
+    "color": "Gemstone Green",
+    "price" : 5000.00,
+    "modality": "Monthly",
+    "base curve": 8.6,
+    "diameter": 14.5, 
+    "water content": 55,
+    "image": "assets/images/green.jpg",
+    "material": " 45% polymer (phemfilcon)",
+    "description": "FreshLook eye contact lenses have progressed to be one of the most leading brands of contact lenses across the globe. They offer a huge array of gorgeous contact lens tones whose need has ever been rising. The FreshLook eye lenses are manufactured by one of the most famous eye care professionals, Alcon Ciba Vision. These eye lenses have been designed to suit both light and dark-hued eyes. They can boost your natural eye shade and provide you a more subtle appearance. FreshLook colored eye lenses are the best choices if you require to totally change your look; whether you want to take on a bold, classic, innocent, or dramatic look. "
+ },
+ {
+    "id" : 10,
+    "color": "Green Yellow",
+    "price" : 3450.00,
+    "modality": "Monthly",
+    "base curve": 8.6,
+    "diameter": 14.5, 
+    "water content": 38,
+    "image": "assets/images/yellow.jpg",
+    "material": " Polymacon",
+    "description": "Bella Contact Lenses were launched back in 2008 in the Middle East, Lebanon. Their Natural collection is one of the earlier collections that is still quite popular due to the natural look of the lens. The collection includes eye lenses in ten glorious colors. The Bella Green Yellow Eye Lenses are most suitable for those who are looking for greenish yellow for their eye color. These stunning shades are not only extremely comfortable to wear but also provide beauty and depth to your eyes. "
+ }
+]
